@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "973286103279",
+    "project_id": "sourav-d0090",
+    "storage_bucket": "sourav-d0090.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:973286103279:android:d01f1939c9c5be1c99a31a",
+        "android_client_info": {
+          "package_name": "com.example.sourav_project.sourav_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKrMNJI5B9Yb-J_uavJWSeVT-2mLJnqeQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:973286103279:android:809e783248b13cfa99a31a",
+        "android_client_info": {
+          "package_name": "com.example.souravproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKrMNJI5B9Yb-J_uavJWSeVT-2mLJnqeQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
